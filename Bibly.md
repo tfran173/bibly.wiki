@@ -1,4 +1,4 @@
- Bibly - Biblia para todos
+## Bibly - Biblia para todos
 
 Bibly es una app para leer la Biblia (Reina-Valera 1909), seguir planes de lectura, subrayar, anotar, escuchar capítulos y ganar medallas. Funciona en el teléfono y en el computador, y también sin internet.
 
@@ -26,7 +26,7 @@ Bibly es una app para leer la Biblia (Reina-Valera 1909), seguir planes de lectu
 
 ---
 
- 🏠 Vestíbulo
+## 🏠 Vestíbulo
 
 Qué encuentras:
 - Racha 🔥: cuántos días seguidos has leído. Las semanas que has cumplido aparecen en la fila de 7 días.
@@ -41,7 +41,7 @@ Cosas ocultas:
 
 ---
 
- 📖 Plan
+## 📖 Plan
 
 Planes disponibles:
 - Empieza aquí: 7 días: para quien no conoce la Biblia. Incluye Génesis 1, Juan 1, Romanos, Efesios 2, Mateo 5, Salmos 23 y 1 Corintios 13. Cada día tiene un título y una frase para empezar.
@@ -59,7 +59,7 @@ Cómo se usa:
 
 ---
 
- 📚 Leer
+## 📚 Leer
 
 1. Elige **Antiguo** o **Nuevo Testamento**.
 2. Toca el libro y luego el capítulo.
@@ -85,7 +85,7 @@ Buscar palabras:
 
 ---
 
- ✏️ Notas
+## ✏️ Notas
 
 Aquí aparecen todos tus subrayados y notas, ordenados como en la Biblia. Toca uno para abrir el capítulo.
 
@@ -123,7 +123,7 @@ Las medallas se guardan al ganarlas, aunque después desmarques algún día.
 
 ---
 
- 🔊 Escuchar capítulos
+## 🔊 Escuchar capítulos
 
 - Aparece el botón **🔊 Escuchar capítulo** cuando el navegador tiene voz en español.
 - Lee versículo por versículo y resalta el que suena.
@@ -132,7 +132,7 @@ Las medallas se guardan al ganarlas, aunque después desmarques algún día.
 
 ---
 
- 📱 Instalar en el teléfono
+## 📱 Instalar en el teléfono
 
 **Android (Chrome):** abre la dirección de la app, toca los tres puntos y elige **Instalar aplicación**.
 
@@ -142,7 +142,7 @@ Después funciona sin internet. Los datos siguen siendo los de ese dispositivo.
 
 ---
 
- ❓ Preguntas frecuentes
+## ❓ Preguntas frecuentes
 
 **¿Se pueden pasar mis datos a otro teléfono?**
 Por ahora no. Los datos se guardan en el navegador de cada dispositivo.
